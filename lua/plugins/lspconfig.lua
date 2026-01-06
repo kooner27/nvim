@@ -245,7 +245,7 @@ return {
             -- '--include-cleaner-stdlib',
             -- '--query-driver=/usr/bin/gcc,/usr/bin/clang,/usr/bin/g++,/usr/bin/clang++',
           },
-          filetypes = { 'c', 'cpp', 'objc', 'objcpp', 'h' },
+          filetypes = { 'c', 'cpp', 'h' },
         },
 
         rust_analyzer = {},
