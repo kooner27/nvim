@@ -119,6 +119,19 @@ vim.api.nvim_set_keymap(
   { noremap = true, silent = true } -- Non-recursive and silent
 )
 
+vim.api.nvim_create_autocmd('FileType', {
+  pattern = 'markdown',
+  callback = function()
+    -- Disable smart indentation logic
+    vim.opt_local.shiftwidth = 2 -- Number of spaces per indentation level
+    vim.opt_local.tabstop = 2 -- Number of spaces for a tab character
+    vim.opt_local.softtabstop = 2 -- Soft tab stop
+    vim.opt_local.expandtab = true -- Use spaces instead of tabs
+    vim.opt_local.smartindent = true -- Enable smart indentation
+    vim.opt_local.autoindent = true -- Copy indentation from the previous line
+  end,
+})
+
 vim.api.nvim_create_autocmd({ 'BufRead', 'BufNewFile' }, {
   pattern = { '*.cpp', '*.c', '*.h', '*.hpp' }, -- Match C++ source and header files
   callback = function()
