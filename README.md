@@ -1,4 +1,4 @@
-# Installation Steps for Dependencies
+# Install Dependencies
 
 ## 1. Install `ripgrep`
 
