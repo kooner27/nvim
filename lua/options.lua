@@ -16,7 +16,7 @@ vim.g.mapleader = ' '
 
 -- line
 vim.opt.number = true
-vim.opt.fillchars:append { eob = ' ' }
+vim.opt.fillchars:append 'eob: '
 vim.opt.cursorline = true
 
 -- scroll off

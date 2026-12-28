@@ -1,4 +1,9 @@
 -- ~/.config/nvim/lua/plugins/img-clip.lua
+local function image_template(args)
+  local prefix = args.file_path:match '^attachments/' and './' or ''
+  return '<img src="' .. prefix .. '$FILE_PATH" width="600">'
+end
+
 return {
   'HakonHarnes/img-clip.nvim',
   event = 'VeryLazy',
@@ -17,12 +22,12 @@ return {
       markdown = {
         url_encode_path = true,
         download_images = false,
-        template = '<img src="$FILE_PATH">', -- same as html default
+        template = image_template, -- same as html default
       },
 
       html = {
         url_encode_path = true,
-        template = '<img src="$FILE_PATH">',
+        template = image_template,
       },
     },
   },
