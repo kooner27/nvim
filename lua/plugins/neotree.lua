@@ -84,6 +84,7 @@ return {
 
       filesystem = {
         -- your other filesystem options if any
+        hijack_netrw_behavior = 'disabled',
       },
     }
   end,
