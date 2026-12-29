@@ -20,10 +20,8 @@ return {
       heading = {
         style = 'accent',
 
-        -- D2Coding Bold (English + Korean)
         graphics = {
           font = '/mnt/c/Users/prabh/AppData/Local/Microsoft/Windows/Fonts/D2CodingBold-Ver1.3.2-20180524.ttf',
-          -- font = '/mnt/c/Windows/Fonts/seguiemj.ttf',
         },
 
         h1 = { fg = colors[1] },
@@ -64,10 +62,8 @@ return {
       end
     end
 
-    -- Apply immediately
     set_heading_colors()
 
-    -- Reapply whenever the Neovim colourscheme changes
     vim.api.nvim_create_autocmd('ColorScheme', {
       group = vim.api.nvim_create_augroup('MarkdownHeadingColors', {
         clear = true,
